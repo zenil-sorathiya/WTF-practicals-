@@ -1,0 +1,233 @@
+/* Basic page styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f6f8f4;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #2e7d32;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    border-radius: 50%;
+    background-color: #ffffff;
+}
+
+.logo h1 {
+    font-size: 28px;
+}
+
+/* Navigation */
+
+nav ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c8e6c9;
+}
+
+/* Banner */
+
+.banner {
+    background-color: #a5d6a7;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.banner h2 {
+    font-size: 30px;
+    color: #1b5e20;
+}
+
+.banner p {
+    max-width: 600px;
+    margin: 15px auto;
+}
+
+.button {
+    display: inline-block;
+    background-color: #2e7d32;
+    color: #ffffff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #1b5e20;
+}
+
+/* Sections */
+
+section {
+    background-color: #ffffff;
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 900px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 10px;
+}
+
+/* Table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+th,
+td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #e8f5e9;
+}
+
+/* Featured section */
+
+.featured article {
+    text-align: center;
+}
+
+.featured img {
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Contact form */
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #2e7d32;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+/* Aside */
+
+aside {
+    background-color: #e8f5e9;
+    padding: 20px;
+    max-width: 900px;
+    margin: 25px auto;
+    border-radius: 8px;
+}
+
+aside h3 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+aside ul {
+    margin-left: 25px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #2e7d32;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer a {
+    color: #c8e6c9;
+    text-decoration: none;
+}
+
+/* Small screen adjustment */
+
+@media (max-width: 600px) {
+    nav li {
+        display: block;
+        margin-bottom: 10px;
+    }
+
+    .logo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .featured img {
+        width: 100%;
+        height: auto;
+    }
+}
