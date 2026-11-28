@@ -1,0 +1,8 @@
+Why I made these changes: I modified Practical6's js by replacing the catch block message with a clearer travel package loading message. The original text began with "Error:" and now begins with "Unable to load travel packages:".
+I selected this change so the message explains the loading failure.
+
+Effect on the project: When fetching packages fails, the status area shows "Unable to load travel packages:" followed by the error message and retry instruction. This affects the catch block inside the  function, especially after a failed fetch or JSON error.
+The Fetch API structure, status class and the rest of the timer, storage and callback code remain unchanged.
+
+What I learned: I learned that a catch block in handles errors thrown during fetching or JSON processing.
+The status.textContent statement controls the text shown to the user in the fetch status area.
